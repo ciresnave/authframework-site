@@ -1,0 +1,20 @@
+// Cloudflare Workers static assets (PM ruling 2026-12-14, as for the foundation site, board 234).
+// A static site with no Worker script: Wrangler uploads ./dist as static assets; dist/_headers
+// (from public/_headers) sets the response headers. Nothing here has been deployed or run.
+{
+  "name": "authframework-site",
+  "compatibility_date": "2026-12-14",
+  "assets": {
+    "directory": "./dist",
+    // dist/404.html exists (src/pages/404.astro): serve it with a 404 status.
+    "not_found_handling": "404-page",
+    // astro.config.mjs sets trailingSlash "never": serve /features from features/index.html and
+    // redirect /features/ to it. The default ("auto-trailing-slash") would do the reverse.
+    "html_handling": "drop-trailing-slash"
+  },
+  // Non-production (PR) builds run `npx wrangler preview`, which errors without this key.
+  "previews": {},
+  // Custom Domain: Cloudflare creates the DNS record and certificate. An existing record on the
+  // hostname blocks this, so it is deleted in the dashboard first.
+  "routes": [{ "pattern": "authframework.dev", "custom_domain": true }]
+}

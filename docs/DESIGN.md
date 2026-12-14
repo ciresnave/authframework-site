@@ -5,8 +5,9 @@ exists. Nothing on the site is written until its source is in the table below.
 
 ## What this site is
 
-A small static Astro site on Cloudflare Pages (P2, Git integration; project `authframework-site`; CireSnave does the
-dashboard click-through) that describes the `auth-framework` crate. **It describes the published crate, not `main`.** Facts
+A small static Astro site on Cloudflare Workers static assets (Workers Builds, Git integration; Worker
+`authframework-site`, `wrangler.jsonc`; CireSnave does the dashboard click-through; first designed for Pages, changed
+by PM ruling 2026-12-14) that describes the `auth-framework` crate. **It describes the published crate, not `main`.** Facts
 below were first read on 2026-10-17 from `ciresnave/auth-framework` `origin/main` and, where a claim is about what a user gets,
 from a **published tarball** (`static.crates.io/crates/auth-framework/auth-framework-<version>.crate`). The 2026-10-17 reads
 (rc73 tarball) are stale for versions and security; those two areas are rebuilt from live APIs as described below, and every
@@ -83,8 +84,8 @@ was observed instead of the README's text. Result is recorded in the site PR, no
 ## Not in this PR / needs someone else
 
 - Repo write access for `ciresnave-bot` (the first push returned 403; PM asked).
-- CireSnave: Cloudflare Pages click-through (project name `authframework-site`), then `dns-pages`/`pages-domains` equivalents for
-  the `authframework.dev` zone. `plan.mjs` here is specific to the three foundation domains; the new zone gets its own steps.
+- CireSnave: in the Cloudflare dashboard, delete any existing DNS record on the `authframework.dev` apex, then import this
+  repo as a Workers project named `authframework-site` (the custom domain comes from `wrangler.jsonc`).
 - Whether the footer names CireSnave and an address: the site shows only what `SECURITY.md` and `Cargo.toml` already publish.
 
 ## Naming (AuthAnt rename pending, approved 2026-10-21)

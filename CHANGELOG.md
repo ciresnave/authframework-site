@@ -3,6 +3,14 @@
 Versions follow the portfolio rule: every pushed change bumps the version; pre-1.0 the second number is the
 breaking-change number. The PM allocates the number at gate time.
 
+## 0.1.5 - 2026-12-14
+
+Number provisional until pm-assist confirms at the gate. Not breaking.
+
+- Hosting is Cloudflare Workers static assets, not Pages (PM ruling 2026-12-14): `wrangler.jsonc` added (assets `./dist`, 404 page, no-trailing-slash URLs, `previews`, custom domain `authframework.dev`); `docs/DESIGN.md`, `README.md` and the `_headers` comment updated. Not deployed.
+- npm: astro 7.5.1, @astrojs/check 0.9.12, @playwright/test 1.66.0, @axe-core/playwright 4.14.1, plus transitive updates. typescript stays 6.0.3 (`astro check` refuses 7); @types/node stays on 22, the Node version the site builds with.
+- CI: actions/setup-node v7.2.0; advisory CodeRipper `portfolio` job pinned to `0f858a83` (installs coderipper 0.48.27).
+
 ## 0.1.4 - 2026-11-18
 
 Number provisional: waiting for the PM's allocation line before the merge.
