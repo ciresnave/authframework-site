@@ -1,4 +1,4 @@
-# Cloudflare Pages security headers, applied to every route. Same shape as the sibling site.
+# Security headers for every route (Workers static assets reads dist/_headers). Same shape as the sibling site.
 # This site has no scripts and every stylesheet is a file, so 'self' is enough;
 # tests/security.spec.ts fails if the built HTML ever needs an inline script or style.
 /*
