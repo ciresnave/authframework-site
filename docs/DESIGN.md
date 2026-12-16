@@ -42,6 +42,7 @@ named as available.
 | Security | How to report: email, not a public issue | `SECURITY.md` "Reporting Security Vulnerabilities" (the address printed there) |
 | Install (`install-recording`) | The commands, the README "Basic Usage" program unchanged, and what the run printed, with date, Rust and cargo versions, OS. **No crate version is written**: the page says `cargo add auth-framework` | A recorded run by the auth-framework lane, 2026-11-18, kept at `docs/recordings/QUICKSTART-RECORDING-2026-11-18.txt` (only edit: a local home-directory path removed). It printed only `Token is valid!`; the permission line the program also checks did not print, and the page says so without explaining why |
 | Install (`install-readme`) | The README's own dependency line failed to resolve when tried exactly as written (shown with cargo's output, repeated yanked-release lines elided and marked) | Run B of the same recording. The page does not call the README wrong beyond what the output shows |
+| AuthAnt page (`/authant`, authant.net) | AuthAnt is the project's brand; it is published today as the `auth-framework` crate. Nothing else is claimed under the brand name | "Naming" below (rename approved 2026-10-21, pending); crate name from `src/config.ts` |
 | Docs | Links: docs.rs, CHANGELOG, repository, crates.io | docs.rs link per version the build names; build checks each returns 200 |
 
 ## Words the site will not copy from the README, and why

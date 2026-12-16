@@ -10,6 +10,7 @@ export const CLAIMS = [
   'security-advisories',
   'security-reporting',
   'docs-links',
+  'authant-brand',
   'features-protocols',
   'features-storage',
   'features-web',
