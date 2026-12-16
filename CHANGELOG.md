@@ -3,6 +3,12 @@
 Versions follow the portfolio rule: every pushed change bumps the version; pre-1.0 the second number is the
 breaking-change number. The PM allocates the number at gate time.
 
+## 0.1.6 - 2026-12-16
+
+Number provisional until pm-assist confirms at the gate. Not breaking.
+
+- `/authant`: the AuthAnt one-page brand page (ROADMAP row 4 of the foundation site, decision 251 B; hosting route approved by pm-web 2026-12-16). It reads as the project's page on authframework.dev too; binding `authant.net` to it is a PM and CireSnave Cloudflare step, not done here. Reuses the build-time crates.io read and the claim tags; adds claim id `authant-brand`.
+
 ## 0.1.5 - 2026-12-14
 
 Number provisional until pm-assist confirms at the gate. Not breaking.

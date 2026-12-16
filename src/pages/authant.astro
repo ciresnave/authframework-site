@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config.ts';
+import { crateInfo } from '../lib/crates.ts';
+const c = await crateInfo();
+---
+<Base title={SITE.brandName} description={c.description}>
+  <h1>{SITE.brandName}</h1>
+  <p data-claim="authant-brand">{SITE.brandName} is published today as the <code>{SITE.crateName}</code> crate.</p>
+  <p data-claim="home-description">{c.description}</p>
+  <p data-claim="home-licence">Licence: {c.license}.</p>
+  <p data-claim="maturity-lines">The newest published version is <code>{c.current}</code>. See <a href="/maturity">Maturity</a> for which lines are stable and which are release candidates.</p>
+  <ul>
+    <li data-claim="docs-links"><a href="/">Documentation site</a></li>
+    <li data-claim="docs-links"><a href={SITE.repoUrl}>Source on GitHub</a></li>
+    <li data-claim="docs-links"><a href={`https://crates.io/crates/${SITE.crateName}`}>crates.io</a></li>
+    <li data-claim="docs-links"><a href={`https://docs.rs/${SITE.crateName}`}>docs.rs</a></li>
+  </ul>
+</Base>

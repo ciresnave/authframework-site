@@ -4,6 +4,8 @@
 // identifiers, not brand: published versions stay under the old crate name.
 export const SITE = {
   productName: 'auth-framework',
+  // The brand the one-page /authant describes (rename approved 2026-10-21, pending): not the crate name.
+  brandName: 'AuthAnt',
   domain: 'authframework.dev',
   repoUrl: 'https://github.com/ciresnave/auth-framework',
   repoSlug: 'ciresnave/auth-framework',
